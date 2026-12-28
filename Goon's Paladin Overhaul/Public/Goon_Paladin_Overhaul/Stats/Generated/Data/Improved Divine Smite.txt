@@ -21,6 +21,7 @@ data "ExtraDescription" "h71374fc8g784cg41e3ga5f0g9cc48ba14c84;2"
 data "Properties" "Highlighted;IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar"
 // data "Boosts" "IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Radiant)"
 data "Boosts" "IF(Goon_IsAttackUsingMeleeWeapon()):CharacterWeaponDamage(1d8,Radiant)"
+data "ToggleOnFunctors" ""
 
 // ==================================== ChizFreak's Improved Unholy Smite for Oathbreakers ====================================
 
@@ -41,6 +42,7 @@ data "ExtraDescription" "h71374fc8g784cg41e3ga5f0g9cc48ba14c84;2"
 data "Properties" "Highlighted;IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar"
 // data "Boosts" "IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Necrotic)"
 data "Boosts" "IF(Goon_IsAttackUsingMeleeWeapon()):CharacterWeaponDamage(1d8,Necrotic)"
+data "ToggleOnFunctors" ""
 
 // ==================================== Xarara's Improved Profane Smite for Blackguard ====================================
 
@@ -60,3 +62,4 @@ data "ExtraDescription" "h71374fc8g784cg41e3ga5f0g9cc48ba14c84;2"
 // data "Properties" "Highlighted;IsToggled;ToggledDefaultOn;ToggledDefaultAddToHotbar"
 // data "Boosts" "IF(IsMeleeAttack()):CharacterWeaponDamage(1d8,Necrotic);IF(IsRangedAttack()):CharacterWeaponDamage(1d8,Necrotic)"
 data "Boosts" "IF(Goon_IsAttackUsingMeleeWeapon()):CharacterWeaponDamage(1d8,Necrotic)"
+data "ToggleOnFunctors" ""
